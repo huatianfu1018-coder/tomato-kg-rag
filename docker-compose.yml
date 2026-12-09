@@ -1,0 +1,21 @@
+# Neo4j 5.12 服务端（论文表9 目标版本）
+# 启动：docker compose up -d ；停服：docker compose down
+# 端口避让已有 job-match 项目：HTTP 17474 / Bolt 17687。
+# 数据持久化在命名卷 neo4j_data。
+services:
+  neo4j:
+    image: neo4j:5.12-community
+    container_name: tomato-rag-neo4j
+    ports:
+      - "17474:7474"  # 浏览器 HTTP 界面（避让已有 job-match 占用的 7474）
+      - "17687:7687"  # Bolt 驱动端口（避让已有 job-match 占用的 7687）
+    environment:
+      - NEO4J_AUTH=neo4j/ChangeMe_2026
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+    restart: unless-stopped
+
+volumes:
+  neo4j_data:
+  neo4j_logs:

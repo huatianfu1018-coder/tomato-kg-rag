@@ -1,0 +1,416 @@
+{
+  "split": "all",
+  "n": 669,
+  "generate": true,
+  "kg_triples": 1874,
+  "variants": {
+    "full": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.5222,
+      "Recall@3": 0.9755,
+      "Recall@10": 0.9905,
+      "F1@3": 0.665,
+      "Hit@3": 0.9937,
+      "MRR": 0.9705,
+      "SourceCoverage": 1.0,
+      "Trace": 0.5222,
+      "ESR": 0.9836,
+      "UER": 0.0164,
+      "ECR": 0.9818,
+      "RefCoverage": 0.6155,
+      "RefusalAcc": 1.0,
+      "Fabricated": 0.0,
+      "AnswerLen": 156.8,
+      "LatencyRetr_ms": 147.0,
+      "LatencyGen_ms": null,
+      "Latency_ms": 147.0,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.5725,
+          "ESR": 0.9833,
+          "ECR": 0.975,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.6962,
+          "ESR": 0.984,
+          "ECR": 0.9808,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 1.0,
+          "ECR": null,
+          "RefusalAcc": 1.0
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.6871,
+          "ESR": 0.9807,
+          "ECR": 0.9811,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.6798,
+          "ESR": 0.9888,
+          "ECR": 0.9944,
+          "RefusalAcc": null
+        }
+      },
+      "label": "完整模型",
+      "switches": {
+        "use_graph": true,
+        "use_rerank": true,
+        "use_routing": true,
+        "use_provenance": true
+      },
+      "wall_s": 2089.5
+    },
+    "wo_graph": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.4752,
+      "Recall@3": 0.9011,
+      "Recall@10": 0.9185,
+      "F1@3": 0.6079,
+      "Hit@3": 0.9652,
+      "MRR": 0.9428,
+      "SourceCoverage": 1.0,
+      "Trace": 0.4752,
+      "ESR": 0.9773,
+      "UER": 0.0227,
+      "ECR": 0.9161,
+      "RefCoverage": 0.5775,
+      "RefusalAcc": 0.9189,
+      "Fabricated": 0.0,
+      "AnswerLen": 158.5,
+      "LatencyRetr_ms": 112.9,
+      "LatencyGen_ms": null,
+      "Latency_ms": 112.9,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.5625,
+          "ESR": 0.9812,
+          "ECR": 0.9708,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.6327,
+          "ESR": 0.9776,
+          "ECR": 0.8846,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 0.9144,
+          "ECR": null,
+          "RefusalAcc": 0.9189
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.6229,
+          "ESR": 0.9809,
+          "ECR": 0.907,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.5921,
+          "ESR": 0.9831,
+          "ECR": 0.8989,
+          "RefusalAcc": null
+        }
+      },
+      "label": "w/o 图谱通道",
+      "switches": {
+        "use_graph": false,
+        "use_rerank": true,
+        "use_routing": true,
+        "use_provenance": true
+      },
+      "wall_s": 2056.7
+    },
+    "wo_rerank": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.4267,
+      "Recall@3": 0.8283,
+      "Recall@10": 0.9905,
+      "F1@3": 0.5497,
+      "Hit@3": 0.9256,
+      "MRR": 0.8125,
+      "SourceCoverage": 1.0,
+      "Trace": 0.4267,
+      "ESR": 0.9798,
+      "UER": 0.0202,
+      "ECR": 0.8402,
+      "RefCoverage": 0.5237,
+      "RefusalAcc": 0.7838,
+      "Fabricated": 0.0,
+      "AnswerLen": 177.8,
+      "LatencyRetr_ms": 139.6,
+      "LatencyGen_ms": null,
+      "Latency_ms": 139.6,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.5492,
+          "ESR": 0.9917,
+          "ECR": 0.9458,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.55,
+          "ESR": 0.9808,
+          "ECR": 0.7981,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 1.0,
+          "ECR": null,
+          "RefusalAcc": 0.7838
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.552,
+          "ESR": 0.9735,
+          "ECR": 0.814,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.5404,
+          "ESR": 0.9813,
+          "ECR": 0.8315,
+          "RefusalAcc": null
+        }
+      },
+      "label": "w/o 统一重排",
+      "switches": {
+        "use_graph": true,
+        "use_rerank": false,
+        "use_routing": true,
+        "use_provenance": true
+      },
+      "wall_s": 2146.2
+    },
+    "wo_routing": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.385,
+      "Recall@3": 0.7144,
+      "Recall@10": 0.875,
+      "F1@3": 0.4894,
+      "Hit@3": 0.8038,
+      "MRR": 0.7017,
+      "SourceCoverage": 1.0,
+      "Trace": 0.385,
+      "ESR": 0.9728,
+      "UER": 0.0272,
+      "ECR": 0.754,
+      "RefCoverage": 0.5071,
+      "RefusalAcc": 1.0,
+      "Fabricated": 0.0,
+      "AnswerLen": 102.0,
+      "LatencyRetr_ms": 139.8,
+      "LatencyGen_ms": null,
+      "Latency_ms": 139.8,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.3625,
+          "ESR": 0.8944,
+          "ECR": 0.6958,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.525,
+          "ESR": 0.9712,
+          "ECR": 0.7308,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 1.0,
+          "ECR": null,
+          "RefusalAcc": 1.0
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.5232,
+          "ESR": 0.9906,
+          "ECR": 0.7749,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.4989,
+          "ESR": 0.9944,
+          "ECR": 0.7584,
+          "RefusalAcc": null
+        }
+      },
+      "label": "w/o 智能路由",
+      "switches": {
+        "use_graph": true,
+        "use_rerank": true,
+        "use_routing": false,
+        "use_provenance": true
+      },
+      "wall_s": 1874.9
+    },
+    "wo_provenance": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.5222,
+      "Recall@3": 0.9755,
+      "Recall@10": 0.9905,
+      "F1@3": 0.665,
+      "Hit@3": 0.9937,
+      "MRR": 0.9705,
+      "SourceCoverage": 1.0,
+      "Trace": 0.0,
+      "ESR": 0.9807,
+      "UER": 0.0193,
+      "ECR": 0.9818,
+      "RefCoverage": 0.5649,
+      "RefusalAcc": 0.973,
+      "Fabricated": 0.0,
+      "AnswerLen": 150.6,
+      "LatencyRetr_ms": 139.1,
+      "LatencyGen_ms": null,
+      "Latency_ms": 139.1,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.5725,
+          "ESR": 0.975,
+          "ECR": 0.975,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.6962,
+          "ESR": 0.976,
+          "ECR": 0.9808,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 1.0,
+          "ECR": null,
+          "RefusalAcc": 0.973
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.6871,
+          "ESR": 0.9838,
+          "ECR": 0.9811,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.6798,
+          "ESR": 0.97,
+          "ECR": 0.9944,
+          "RefusalAcc": null
+        }
+      },
+      "label": "w/o 溯源绑定",
+      "switches": {
+        "use_graph": true,
+        "use_rerank": true,
+        "use_routing": true,
+        "use_provenance": false
+      },
+      "wall_s": 2001.6
+    },
+    "wo_all": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.3238,
+      "Recall@3": 0.6551,
+      "Recall@10": 0.9185,
+      "F1@3": 0.4225,
+      "Hit@3": 0.7737,
+      "MRR": 0.6469,
+      "SourceCoverage": 1.0,
+      "Trace": 0.0,
+      "ESR": 0.969,
+      "UER": 0.031,
+      "ECR": 0.678,
+      "RefCoverage": 0.4486,
+      "RefusalAcc": 0.8378,
+      "Fabricated": 0.0,
+      "AnswerLen": 113.5,
+      "LatencyRetr_ms": 108.1,
+      "LatencyGen_ms": null,
+      "Latency_ms": 108.1,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.4858,
+          "ESR": 0.9875,
+          "ECR": 0.875,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.3577,
+          "ESR": 0.9663,
+          "ECR": 0.5385,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 0.7973,
+          "ECR": null,
+          "RefusalAcc": 0.8378
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.4186,
+          "ESR": 0.9829,
+          "ECR": 0.6509,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.391,
+          "ESR": 0.9588,
+          "ECR": 0.6067,
+          "RefusalAcc": null
+        }
+      },
+      "label": "w/o 全部模块",
+      "switches": {
+        "use_graph": false,
+        "use_rerank": false,
+        "use_routing": false,
+        "use_provenance": false
+      },
+      "wall_s": 1905.9
+    }
+  }
+}

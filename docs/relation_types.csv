@@ -1,0 +1,12 @@
+﻿predicate,definition,domain,range
+HOSTED_ON,寄生于,Disease/Disorder/Pest,Crop
+HAS_ALIAS,别名为,Disease/Disorder,Alias
+AFFECTS_PART,为害部位,Disease/Disorder/Pest,PlantPart
+HAS_SYMPTOM,表现为,Disease/Disorder/Pest,SymptomEvidence
+CAUSED_BY,由病原导致,Disease,Pathogen
+HAS_CAUSAL_FACTOR,由非生物因素导致,Disorder,AbioticFactor
+OCCURS_UNDER,发生条件,Disease/Disorder/Pest,OccurrenceEvidence
+CONTROLLED_BY,防治措施,Disease/Disorder/Pest,ControlEvidence
+HAS_CHEMICAL_CONTROL,化学防治信息,Disease/Disorder,ChemicalControlEvidence
+DESCRIBED_BY,一般描述,Disease/Disorder/Pest,DescriptionEvidence
+TRANSMITTED_BY,传播媒介,Disease,Pest

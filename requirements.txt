@@ -1,0 +1,30 @@
+# =====================================================================
+# 番茄叶部病虫害 Graph-RAG 实验环境依赖清单
+# 基底环境：conda env `tcm-py312`（Python 3.12.15，Windows）
+# 解释器：G:\anaconda\anaconda\envs\tcm-py312\python.exe
+# 下列版本为本机实测锁定值；`torch+cu124` 需从 PyTorch 官方源安装，
+# 直接 `pip install -r requirements.txt` 在全新机器上拉不到 CUDA wheel。
+# =====================================================================
+
+# ---------- 运行期必需（检索/嵌入/入库/标注表导出） ----------
+numpy==2.2.6
+onnxruntime==1.23.1
+tokenizers==0.22.1
+huggingface_hub==0.34.4
+neo4j==5.28.8          # Python 驱动 5.x，可连接 Neo4j 5.12 服务端
+openpyxl==3.1.5        # 专家复核表 xlsx 导出/读取
+
+# ---------- 生成层与评测增强（BERTScore / 微调 / 对照实验） ----------
+# torch 需按 CUDA 12.4 从 PyTorch 官方源安装：
+#   python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0+cu124
+transformers==4.57.0
+peft==0.17.1
+scipy==1.18.1
+scikit-learn==1.9.1
+chromadb==0.5.11
+
+# ---------- 当前原型未使用，按需再装 ----------
+# langchain            # 检索/生成链路代码未引入 LangChain 编排；对齐论文时再装
+# dgl==1.1.2           # Windows 无官方 wheel 且项目停更；原型以内存图谱替代，不安装
+# faiss-cpu            # 向量通道当前用 numpy 向量缓存 + 内积检索，未用 Faiss

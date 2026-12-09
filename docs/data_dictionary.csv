@@ -1,0 +1,18 @@
+﻿table,field,description
+source_registry.csv,source_id,数据源唯一编号
+source_registry.csv,license,数据源声明的许可
+upstream_sources.csv,upstream_source_id,原始书目、网页或数据库的唯一索引
+upstream_sources.csv,field_or_record_mapping,原始来源与具体字段或记录的映射状态
+raw_records.csv,source_record_id,原始来源中的记录编号
+evidence_units.csv,evidence_id,证据唯一编号
+evidence_units.csv,source_locator,原始表、行或关系ID定位
+evidence_units.csv,rule_score,基于规则的置信评分，不是校准概率
+evidence_units.csv,requires_expert_review,1 表示仍需领域专家复核
+kg_triples.csv,triple_id,三元组唯一编号
+kg_triples.csv,predicate,关系类型
+kg_triples.csv,evidence_id,每个三元组对应的证据
+annotation_spans.csv,normalized_sentence,用于NER/RE训练的规范句
+qa_candidates.csv,split,train/validation/test_internal/test_external/test_unanswerable
+qa_candidates.csv,annotation_status,draft_auto 表示尚未由领域专家签署
+review_queue.csv,priority,P0 最高，P1 中，P2 低
+excluded_evidence.csv,reason,未进入主图谱的源数据及原因

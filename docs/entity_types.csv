@@ -1,0 +1,14 @@
+﻿entity_type,definition,example
+Crop,寄主作物,番茄
+Disease,侵染性病害,番茄早疫病
+Disorder,生理性病害或非侵染性障碍,番茄脐腐病
+Pest,害虫或螨类,烟粉虱
+Pathogen,病原生物,茄链格孢
+AbioticFactor,非生物诱因,持续低温
+SymptomEvidence,带来源的症状证据,叶片出现褐色同心轮纹
+OccurrenceEvidence,发病条件或流行规律证据,温度20至25摄氏度且湿度较高
+ControlEvidence,农业、物理或生物防治证据,清除病残体并轮作
+ChemicalControlEvidence,化学防治证据，需安全复核,杀菌剂或熏蒸措施
+PlantPart,寄主受害部位,叶片
+Alias,别名或异名,轮纹病
+DescriptionEvidence,一般描述证据,番茄主要叶部病害

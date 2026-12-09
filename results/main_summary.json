@@ -1,0 +1,376 @@
+{
+  "source": "htf",
+  "split": "all",
+  "n": 669,
+  "generate": true,
+  "kg_entities": 1434,
+  "kg_triples": 1874,
+  "methods": {
+    "naive": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.3238,
+      "Recall@3": 0.6551,
+      "Recall@10": 0.9185,
+      "F1@3": 0.4225,
+      "Hit@3": 0.7737,
+      "MRR": 0.6469,
+      "SourceCoverage": 1.0,
+      "Trace": 0.3238,
+      "ESR": 0.9652,
+      "UER": 0.0348,
+      "ECR": 0.678,
+      "RefCoverage": 0.4747,
+      "RefusalAcc": 0.7568,
+      "Fabricated": 0.0,
+      "AnswerLen": 180.3,
+      "LatencyRetr_ms": 118.7,
+      "LatencyGen_ms": 3079.9,
+      "Latency_ms": 3198.6,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.4858,
+          "ESR": 0.9917,
+          "ECR": 0.875,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.3577,
+          "ESR": 0.9663,
+          "ECR": 0.5385,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 0.8784,
+          "ECR": null,
+          "RefusalAcc": 0.7568
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.4186,
+          "ESR": 0.9636,
+          "ECR": 0.6509,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.391,
+          "ESR": 0.9719,
+          "ECR": 0.6067,
+          "RefusalAcc": null
+        }
+      },
+      "wall_s": 2165.7
+    },
+    "ms_graphrag": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.1234,
+      "Recall@3": 0.25,
+      "Recall@10": 0.5791,
+      "F1@3": 0.1611,
+      "Hit@3": 0.3149,
+      "MRR": 0.2226,
+      "SourceCoverage": 1.0,
+      "Trace": 0.1234,
+      "ESR": 0.9826,
+      "UER": 0.0174,
+      "ECR": 0.2777,
+      "RefCoverage": 0.3766,
+      "RefusalAcc": 1.0,
+      "Fabricated": 0.0,
+      "AnswerLen": 175.3,
+      "LatencyRetr_ms": 139.9,
+      "LatencyGen_ms": 2955.0,
+      "Latency_ms": 3094.9,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.1983,
+          "ESR": 0.9792,
+          "ECR": 0.3542,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.1596,
+          "ESR": 0.9519,
+          "ECR": 0.2404,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 0.973,
+          "ECR": null,
+          "RefusalAcc": 1.0
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.1566,
+          "ESR": 0.9874,
+          "ECR": 0.2682,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.1303,
+          "ESR": 0.9888,
+          "ECR": 0.236,
+          "RefusalAcc": null
+        }
+      },
+      "wall_s": 2096.2
+    },
+    "lightrag": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.1569,
+      "Recall@3": 0.2532,
+      "Recall@10": 0.5854,
+      "F1@3": 0.187,
+      "Hit@3": 0.3165,
+      "MRR": 0.2234,
+      "SourceCoverage": 1.0,
+      "Trace": 0.1569,
+      "ESR": 0.9873,
+      "UER": 0.0127,
+      "ECR": 0.2801,
+      "RefCoverage": 0.3663,
+      "RefusalAcc": 1.0,
+      "Fabricated": 0.0,
+      "AnswerLen": 170.0,
+      "LatencyRetr_ms": 160.5,
+      "LatencyGen_ms": 2935.0,
+      "Latency_ms": 3095.5,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.2025,
+          "ESR": 0.9875,
+          "ECR": 0.3542,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.1788,
+          "ESR": 0.9423,
+          "ECR": 0.2404,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 0.9865,
+          "ECR": null,
+          "RefusalAcc": 1.0
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.1913,
+          "ESR": 0.9933,
+          "ECR": 0.2722,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.1528,
+          "ESR": 0.9888,
+          "ECR": 0.236,
+          "RefusalAcc": null
+        }
+      },
+      "wall_s": 2096.2
+    },
+    "hybridrag": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.3107,
+      "Recall@3": 0.6147,
+      "Recall@10": 0.875,
+      "F1@3": 0.4025,
+      "Hit@3": 0.7563,
+      "MRR": 0.5585,
+      "SourceCoverage": 1.0,
+      "Trace": 0.3106,
+      "ESR": 0.9885,
+      "UER": 0.0115,
+      "ECR": 0.6606,
+      "RefCoverage": 0.5032,
+      "RefusalAcc": 0.7838,
+      "Fabricated": 0.0,
+      "AnswerLen": 170.5,
+      "LatencyRetr_ms": 111.3,
+      "LatencyGen_ms": 2990.2,
+      "Latency_ms": 3101.5,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.41,
+          "ESR": 0.9917,
+          "ECR": 0.725,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.4038,
+          "ESR": 0.9808,
+          "ECR": 0.6154,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 1.0,
+          "ECR": null,
+          "RefusalAcc": 0.7838
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.4051,
+          "ESR": 0.9847,
+          "ECR": 0.6536,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.3809,
+          "ESR": 1.0,
+          "ECR": 0.6292,
+          "RefusalAcc": null
+        }
+      },
+      "wall_s": 2100.1
+    },
+    "crop_graphrag": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.1569,
+      "Recall@3": 0.2532,
+      "Recall@10": 0.5791,
+      "F1@3": 0.187,
+      "Hit@3": 0.3165,
+      "MRR": 0.2234,
+      "SourceCoverage": 1.0,
+      "Trace": 0.1569,
+      "ESR": 0.9888,
+      "UER": 0.0112,
+      "ECR": 0.2801,
+      "RefCoverage": 0.3608,
+      "RefusalAcc": 1.0,
+      "Fabricated": 0.0,
+      "AnswerLen": 172.1,
+      "LatencyRetr_ms": 137.7,
+      "LatencyGen_ms": 2942.8,
+      "Latency_ms": 3080.4,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.2025,
+          "ESR": 0.9792,
+          "ECR": 0.3542,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.1788,
+          "ESR": 0.9519,
+          "ECR": 0.2404,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 0.9865,
+          "ECR": null,
+          "RefusalAcc": 1.0
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.1913,
+          "ESR": 0.996,
+          "ECR": 0.2722,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.1528,
+          "ESR": 0.9944,
+          "ECR": 0.236,
+          "RefusalAcc": null
+        }
+      },
+      "wall_s": 2086.4
+    },
+    "ours": {
+      "n": 669,
+      "n_answerable": 632,
+      "n_unanswerable": 37,
+      "Precision@3": 0.5222,
+      "Recall@3": 0.9755,
+      "Recall@10": 0.9905,
+      "F1@3": 0.665,
+      "Hit@3": 0.9937,
+      "MRR": 0.9705,
+      "SourceCoverage": 1.0,
+      "Trace": 0.5222,
+      "ESR": 0.9837,
+      "UER": 0.0163,
+      "ECR": 0.9818,
+      "RefCoverage": 0.61,
+      "RefusalAcc": 1.0,
+      "Fabricated": 0.0,
+      "AnswerLen": 156.7,
+      "LatencyRetr_ms": 140.2,
+      "LatencyGen_ms": 2931.0,
+      "Latency_ms": 3071.2,
+      "by_split": {
+        "test_external": {
+          "n": 120,
+          "F1@3": 0.5725,
+          "ESR": 0.9806,
+          "ECR": 0.975,
+          "RefusalAcc": null
+        },
+        "test_internal": {
+          "n": 52,
+          "F1@3": 0.6962,
+          "ESR": 0.9904,
+          "ECR": 0.9808,
+          "RefusalAcc": null
+        },
+        "test_unanswerable": {
+          "n": 37,
+          "F1@3": null,
+          "ESR": 1.0,
+          "ECR": null,
+          "RefusalAcc": 1.0
+        },
+        "train": {
+          "n": 371,
+          "F1@3": 0.6871,
+          "ESR": 0.9796,
+          "ECR": 0.9811,
+          "RefusalAcc": null
+        },
+        "validation": {
+          "n": 89,
+          "F1@3": 0.6798,
+          "ESR": 0.9944,
+          "ECR": 0.9944,
+          "RefusalAcc": null
+        }
+      },
+      "wall_s": 2078.9
+    }
+  }
+}

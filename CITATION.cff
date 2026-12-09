@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or dataset, please cite it as below."
+title: "TomatoLeaf-KG-RAG: a traceable knowledge graph and lightweight Graph-RAG system for tomato leaf diseases and pests"
+version: "1.1"
+date-released: 2026-12-09
+license: MIT
+type: software
+authors:
+  - family-names: HUA
+    given-names: Tianfu
+    affiliation: "College of Software, Shanxi Agricultural University, Jinzhong 030801, China"
+keywords:
+  - tomato leaf disease
+  - knowledge graph
+  - Graph-RAG
+  - retrieval-augmented generation
+  - provenance

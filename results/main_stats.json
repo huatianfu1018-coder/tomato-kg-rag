@@ -1,0 +1,575 @@
+{
+  "dir": "C:\\Users\\Administrator\\Doubao\\chats\\2026-12-03\\new-chat-1\\tomato_rag_dataset\\outputs/eval/htf_all_generate4",
+  "n": 669,
+  "reference": "ours",
+  "comparisons": {
+    "f1": {
+      "name": "f1",
+      "vs": {
+        "crop_graphrag": {
+          "ours": 0.665,
+          "base": 0.187,
+          "delta": 0.4781,
+          "ci95": [
+            0.4495,
+            0.5054
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "hybridrag": {
+          "ours": 0.665,
+          "base": 0.4025,
+          "delta": 0.2625,
+          "ci95": [
+            0.24,
+            0.2856
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "lightrag": {
+          "ours": 0.665,
+          "base": 0.187,
+          "delta": 0.4781,
+          "ci95": [
+            0.4495,
+            0.5054
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "ms_graphrag": {
+          "ours": 0.665,
+          "base": 0.1611,
+          "delta": 0.504,
+          "ci95": [
+            0.4796,
+            0.5272
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "naive": {
+          "ours": 0.665,
+          "base": 0.4225,
+          "delta": 0.2426,
+          "ci95": [
+            0.2191,
+            0.2666
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        }
+      },
+      "p_holm": {}
+    },
+    "precision": {
+      "name": "precision",
+      "vs": {
+        "crop_graphrag": {
+          "ours": 0.5222,
+          "base": 0.1569,
+          "delta": 0.3652,
+          "ci95": [
+            0.3386,
+            0.3906
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "hybridrag": {
+          "ours": 0.5222,
+          "base": 0.3107,
+          "delta": 0.2115,
+          "ci95": [
+            0.193,
+            0.2305
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "lightrag": {
+          "ours": 0.5222,
+          "base": 0.1569,
+          "delta": 0.3652,
+          "ci95": [
+            0.3386,
+            0.3906
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "ms_graphrag": {
+          "ours": 0.5222,
+          "base": 0.1234,
+          "delta": 0.3987,
+          "ci95": [
+            0.3787,
+            0.4182
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "naive": {
+          "ours": 0.5222,
+          "base": 0.3238,
+          "delta": 0.1983,
+          "ci95": [
+            0.1793,
+            0.2178
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        }
+      },
+      "p_holm": {}
+    },
+    "recall": {
+      "name": "recall",
+      "vs": {
+        "crop_graphrag": {
+          "ours": 0.9755,
+          "base": 0.2532,
+          "delta": 0.7223,
+          "ci95": [
+            0.6891,
+            0.7532
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "hybridrag": {
+          "ours": 0.9755,
+          "base": 0.6147,
+          "delta": 0.3608,
+          "ci95": [
+            0.3291,
+            0.3932
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "lightrag": {
+          "ours": 0.9755,
+          "base": 0.2532,
+          "delta": 0.7223,
+          "ci95": [
+            0.6891,
+            0.7532
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "ms_graphrag": {
+          "ours": 0.9755,
+          "base": 0.25,
+          "delta": 0.7255,
+          "ci95": [
+            0.693,
+            0.7563
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "naive": {
+          "ours": 0.9755,
+          "base": 0.6551,
+          "delta": 0.3204,
+          "ci95": [
+            0.2888,
+            0.3528
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        }
+      },
+      "p_holm": {}
+    },
+    "esr": {
+      "name": "esr",
+      "vs": {
+        "crop_graphrag": {
+          "ours": 0.9837,
+          "base": 0.9888,
+          "delta": -0.0051,
+          "ci95": [
+            -0.0135,
+            0.0032
+          ],
+          "p_raw": 0.391621,
+          "n_pairs": 669,
+          "p_holm": 1.0,
+          "sig": "不显著"
+        },
+        "hybridrag": {
+          "ours": 0.9837,
+          "base": 0.9885,
+          "delta": -0.0049,
+          "ci95": [
+            -0.011,
+            0.001
+          ],
+          "p_raw": 0.173399,
+          "n_pairs": 669,
+          "p_holm": 0.693596,
+          "sig": "不显著"
+        },
+        "lightrag": {
+          "ours": 0.9837,
+          "base": 0.9873,
+          "delta": -0.0036,
+          "ci95": [
+            -0.012,
+            0.0044
+          ],
+          "p_raw": 0.637808,
+          "n_pairs": 669,
+          "p_holm": 1.0,
+          "sig": "不显著"
+        },
+        "ms_graphrag": {
+          "ours": 0.9837,
+          "base": 0.9826,
+          "delta": 0.0011,
+          "ci95": [
+            -0.008,
+            0.0102
+          ],
+          "p_raw": 0.632497,
+          "n_pairs": 669,
+          "p_holm": 1.0,
+          "sig": "不显著"
+        },
+        "naive": {
+          "ours": 0.9837,
+          "base": 0.9652,
+          "delta": 0.0185,
+          "ci95": [
+            0.0078,
+            0.0299
+          ],
+          "p_raw": 0.003209,
+          "n_pairs": 669,
+          "p_holm": 0.016046,
+          "sig": "显著"
+        }
+      },
+      "p_holm": {}
+    },
+    "ecr": {
+      "name": "ecr",
+      "vs": {
+        "crop_graphrag": {
+          "ours": 0.9818,
+          "base": 0.2801,
+          "delta": 0.7017,
+          "ci95": [
+            0.6669,
+            0.735
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "hybridrag": {
+          "ours": 0.9818,
+          "base": 0.6606,
+          "delta": 0.3212,
+          "ci95": [
+            0.2888,
+            0.3544
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "lightrag": {
+          "ours": 0.9818,
+          "base": 0.2801,
+          "delta": 0.7017,
+          "ci95": [
+            0.6669,
+            0.735
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "ms_graphrag": {
+          "ours": 0.9818,
+          "base": 0.2777,
+          "delta": 0.7041,
+          "ci95": [
+            0.6693,
+            0.7373
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "naive": {
+          "ours": 0.9818,
+          "base": 0.678,
+          "delta": 0.3038,
+          "ci95": [
+            0.2722,
+            0.3362
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        }
+      },
+      "p_holm": {}
+    },
+    "trace": {
+      "name": "trace",
+      "vs": {
+        "crop_graphrag": {
+          "ours": 0.5222,
+          "base": 0.1569,
+          "delta": 0.3653,
+          "ci95": [
+            0.3386,
+            0.3906
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "hybridrag": {
+          "ours": 0.5222,
+          "base": 0.3106,
+          "delta": 0.2115,
+          "ci95": [
+            0.1931,
+            0.2305
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "lightrag": {
+          "ours": 0.5222,
+          "base": 0.1569,
+          "delta": 0.3653,
+          "ci95": [
+            0.3386,
+            0.3906
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "ms_graphrag": {
+          "ours": 0.5222,
+          "base": 0.1234,
+          "delta": 0.3987,
+          "ci95": [
+            0.3787,
+            0.4183
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "naive": {
+          "ours": 0.5222,
+          "base": 0.3238,
+          "delta": 0.1983,
+          "ci95": [
+            0.1793,
+            0.2178
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        }
+      },
+      "p_holm": {}
+    },
+    "refcov": {
+      "name": "refcov",
+      "vs": {
+        "crop_graphrag": {
+          "ours": 0.61,
+          "base": 0.3608,
+          "delta": 0.2492,
+          "ci95": [
+            0.2176,
+            0.2809
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "hybridrag": {
+          "ours": 0.61,
+          "base": 0.5032,
+          "delta": 0.1068,
+          "ci95": [
+            0.0815,
+            0.1321
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "lightrag": {
+          "ours": 0.61,
+          "base": 0.3663,
+          "delta": 0.2437,
+          "ci95": [
+            0.212,
+            0.2745
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "ms_graphrag": {
+          "ours": 0.61,
+          "base": 0.3766,
+          "delta": 0.2334,
+          "ci95": [
+            0.2025,
+            0.265
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        },
+        "naive": {
+          "ours": 0.61,
+          "base": 0.4747,
+          "delta": 0.1353,
+          "ci95": [
+            0.1068,
+            0.1638
+          ],
+          "p_raw": 0.0,
+          "n_pairs": 632,
+          "p_holm": 0.0,
+          "sig": "显著"
+        }
+      },
+      "p_holm": {}
+    },
+    "refusal_ok": {
+      "name": "refusal_ok",
+      "vs": {
+        "crop_graphrag": {
+          "ours": 1.0,
+          "base": 1.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_raw": 1.0,
+          "n_pairs": 37,
+          "p_holm": 1.0,
+          "sig": "不显著"
+        },
+        "hybridrag": {
+          "ours": 1.0,
+          "base": 0.7838,
+          "delta": 0.2162,
+          "ci95": [
+            0.0811,
+            0.3514
+          ],
+          "p_raw": 0.004678,
+          "n_pairs": 37,
+          "p_holm": 0.018711,
+          "sig": "显著"
+        },
+        "lightrag": {
+          "ours": 1.0,
+          "base": 1.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_raw": 1.0,
+          "n_pairs": 37,
+          "p_holm": 1.0,
+          "sig": "不显著"
+        },
+        "ms_graphrag": {
+          "ours": 1.0,
+          "base": 1.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_raw": 1.0,
+          "n_pairs": 37,
+          "p_holm": 1.0,
+          "sig": "不显著"
+        },
+        "naive": {
+          "ours": 1.0,
+          "base": 0.7568,
+          "delta": 0.2432,
+          "ci95": [
+            0.1081,
+            0.3784
+          ],
+          "p_raw": 0.0027,
+          "n_pairs": 37,
+          "p_holm": 0.013499,
+          "sig": "显著"
+        }
+      },
+      "p_holm": {}
+    }
+  }
+}

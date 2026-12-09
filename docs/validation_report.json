@@ -1,0 +1,18 @@
+{
+  "all_checks_passed": true,
+  "source_registry_unique": true,
+  "entity_ids_unique": true,
+  "triple_ids_unique": true,
+  "all_evidence_sources_registered": true,
+  "all_evidence_has_locator": true,
+  "all_triples_link_evidence": true,
+  "s001_misaligned_occurrence_excluded": 428,
+  "tobacco_record_excluded": true,
+  "chemical_controls_all_flagged": true,
+  "external_subjects_do_not_appear_in_train": true,
+  "external_gold_evidence_overlap_with_train": 0,
+  "qa_ids_unique": true,
+  "qa_count": 669,
+  "leaf_related_triples": 263,
+  "expert_review_status": "pending"
+}

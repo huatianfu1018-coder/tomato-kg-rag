@@ -1,0 +1,189 @@
+{
+  "entities": 1434,
+  "triples": 1874,
+  "entity_types": {
+    "症状": 454,
+    "防治措施": 424,
+    "农药": 170,
+    "环境条件": 120,
+    "病害": 78,
+    "描述事实": 66,
+    "病原": 57,
+    "别名": 39,
+    "害虫": 16,
+    "为害部位": 9,
+    "寄主作物": 1
+  },
+  "relations": {
+    "表现为": 460,
+    "防治": 432,
+    "发生于": 350,
+    "施用": 177,
+    "寄主为": 153,
+    "适宜于": 129,
+    "描述": 67,
+    "引发": 62,
+    "别名为": 42,
+    "传播": 2
+  },
+  "relation_schema": [
+    {
+      "relation": "表现为",
+      "head_type": "病害",
+      "tail_type": "症状",
+      "raw_relation": "HAS_SYMPTOM",
+      "count": 447
+    },
+    {
+      "relation": "防治",
+      "head_type": "病害",
+      "tail_type": "防治措施",
+      "raw_relation": "CONTROLLED_BY",
+      "count": 405
+    },
+    {
+      "relation": "发生于",
+      "head_type": "病害",
+      "tail_type": "为害部位",
+      "raw_relation": "AFFECTS_PART",
+      "count": 323
+    },
+    {
+      "relation": "施用",
+      "head_type": "病害",
+      "tail_type": "农药",
+      "raw_relation": "HAS_CHEMICAL_CONTROL",
+      "count": 177
+    },
+    {
+      "relation": "寄主为",
+      "head_type": "病害",
+      "tail_type": "寄主作物",
+      "raw_relation": "HOSTED_ON",
+      "count": 140
+    },
+    {
+      "relation": "适宜于",
+      "head_type": "病害",
+      "tail_type": "环境条件",
+      "raw_relation": "OCCURS_UNDER",
+      "count": 83
+    },
+    {
+      "relation": "引发",
+      "head_type": "病害",
+      "tail_type": "病原",
+      "raw_relation": "CAUSED_BY",
+      "count": 62
+    },
+    {
+      "relation": "描述",
+      "head_type": "病害",
+      "tail_type": "描述事实",
+      "raw_relation": "DESCRIBED_BY",
+      "count": 54
+    },
+    {
+      "relation": "别名为",
+      "head_type": "病害",
+      "tail_type": "别名",
+      "raw_relation": "HAS_ALIAS",
+      "count": 42
+    },
+    {
+      "relation": "适宜于",
+      "head_type": "病害",
+      "tail_type": "环境条件",
+      "raw_relation": "HAS_CAUSAL_FACTOR",
+      "count": 29
+    },
+    {
+      "relation": "发生于",
+      "head_type": "害虫",
+      "tail_type": "为害部位",
+      "raw_relation": "AFFECTS_PART",
+      "count": 27
+    },
+    {
+      "relation": "防治",
+      "head_type": "害虫",
+      "tail_type": "防治措施",
+      "raw_relation": "CONTROLLED_BY",
+      "count": 27
+    },
+    {
+      "relation": "适宜于",
+      "head_type": "害虫",
+      "tail_type": "环境条件",
+      "raw_relation": "OCCURS_UNDER",
+      "count": 17
+    },
+    {
+      "relation": "描述",
+      "head_type": "害虫",
+      "tail_type": "描述事实",
+      "raw_relation": "DESCRIBED_BY",
+      "count": 13
+    },
+    {
+      "relation": "表现为",
+      "head_type": "害虫",
+      "tail_type": "症状",
+      "raw_relation": "HAS_SYMPTOM",
+      "count": 13
+    },
+    {
+      "relation": "寄主为",
+      "head_type": "害虫",
+      "tail_type": "寄主作物",
+      "raw_relation": "HOSTED_ON",
+      "count": 13
+    },
+    {
+      "relation": "传播",
+      "head_type": "病害",
+      "tail_type": "害虫",
+      "raw_relation": "TRANSMITTED_BY",
+      "count": 2
+    }
+  ],
+  "sources": {
+    "S001": 1087,
+    "S002": 784,
+    "S004": 2,
+    "S005": 1
+  },
+  "confidence": {
+    "mean": 0.847,
+    "min": 0.72,
+    "max": 0.98,
+    "median": 0.86
+  },
+  "qa": {
+    "total": 669,
+    "answerable": 632,
+    "unanswerable": 37,
+    "by_task_type": {
+      "affected_part": 91,
+      "control": 91,
+      "host": 91,
+      "symptom": 91,
+      "occurrence": 79,
+      "chemical_control": 66,
+      "pathogen": 48,
+      "unanswerable": 37,
+      "symptom_to_disease": 35,
+      "alias": 23,
+      "causal_factor": 15,
+      "vector": 2
+    },
+    "avg_key_triples": 1.52,
+    "avg_key_triples_answerable": 1.61
+  },
+  "splits": {
+    "train": 371,
+    "val": 89,
+    "test": 209
+  },
+  "subjects": 78
+}

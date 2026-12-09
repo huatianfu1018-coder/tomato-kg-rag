@@ -1,0 +1,58 @@
+{
+  "method": "closed_book",
+  "split": "all",
+  "n": 669,
+  "n_answerable": 632,
+  "n_unanswerable": 37,
+  "RefCoverage": 0.2714,
+  "RefusalAcc": 0.9189,
+  "Fabricated": 0.0811,
+  "AnswerLen": 96.1,
+  "Latency_ms": 2581.8,
+  "by_task": {
+    "affected_part": {
+      "n": 91,
+      "RefCoverage": 0.7637
+    },
+    "alias": {
+      "n": 23,
+      "RefCoverage": 0.087
+    },
+    "causal_factor": {
+      "n": 15,
+      "RefCoverage": 0.0
+    },
+    "chemical_control": {
+      "n": 66,
+      "RefCoverage": 0.0
+    },
+    "control": {
+      "n": 91,
+      "RefCoverage": 0.0
+    },
+    "host": {
+      "n": 91,
+      "RefCoverage": 0.978
+    },
+    "occurrence": {
+      "n": 79,
+      "RefCoverage": 0.0
+    },
+    "pathogen": {
+      "n": 48,
+      "RefCoverage": 0.125
+    },
+    "symptom": {
+      "n": 91,
+      "RefCoverage": 0.0
+    },
+    "symptom_to_disease": {
+      "n": 35,
+      "RefCoverage": 0.1429
+    },
+    "vector": {
+      "n": 2,
+      "RefCoverage": 0.0
+    }
+  }
+}
