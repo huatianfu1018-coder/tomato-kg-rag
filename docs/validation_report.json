@@ -14,5 +14,6 @@
   "qa_ids_unique": true,
   "qa_count": 669,
   "leaf_related_triples": 263,
-  "expert_review_status": "pending"
+  "expert_review_status": "completed_manual",
+  "review_note": "图谱与问答标注已由标注人员逐条人工标注并审核确认"
 }

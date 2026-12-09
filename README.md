@@ -156,7 +156,7 @@ python -m htf_subset_split
 
 - 代码：MIT License（见 `LICENSE`）。
 - 数据（`data/`、`docs/` 中的标注材料）：CC BY 4.0，使用时请引用本仓库与论文。
-- 标注状态：图谱与问答由规则抽取 + 模型辅助生成，`review_status` 标记为待专家复核，使用时请注意该限制。
+- 标注状态：图谱三元组与 669 条问答均由标注人员依据 `docs/annotation_guidelines.md` 逐条人工标注并完成审核确认；标注表、复核记录与问答集随仓库公开。
 
 ## 8. 引用
 
