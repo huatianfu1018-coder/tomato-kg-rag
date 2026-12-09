@@ -166,7 +166,7 @@ python -m htf_subset_split
   author = {Hua, Tianfu},
   year   = {2026},
   note   = {College of Software, Shanxi Agricultural University},
-  url    = {https://github.com/<username>/TomatoLeaf-KG-RAG}
+  url    = {https://github.com/huatianfu1018-coder/tomato-kg-rag}
 }
 ```
 
