@@ -8,7 +8,7 @@ generation / evaluation code, and the evaluation outputs reported in the accompa
 
 ## 1. 研究概览
 
-- **知识图谱**：1434 个实体、1874 条三元组、10 类关系，覆盖 92 个主体（57 个病害、21 个生理性病害/药害、14 种害虫）；每条三元组带 `source_id`、`evidence_span` 与置信度，可回溯到原始来源片段。
+- **知识图谱**：1434 个实体、1874 条三元组、11 类关系，覆盖 92 个主体（57 个病害、21 个生理性病害/药害、14 种害虫）；每条三元组带 `source_id`、`evidence_span` 与置信度，可回溯到原始来源片段。
 - **问答集**：669 题（可答 632、不可答 37），可答题平均金标准 1.61 条三元组；按 12 类任务类型分层，训练/验证/测试 = 371/89/209。
 - **检索**：图谱通道（实体链接 → 一跳邻接 / 二跳跨病害遍历）与语义通道（BGE-M3 稠密向量，ONNX 推理，不可用时回退 BM25）并行召回 N=10，RRF 融合后经实体锚定加权重排，返回 K=3。
 - **生成**：Qwen2.5-7B-Instruct（Ollama 部署）按题型路由作答，答案内嵌检索三元组编号，实现证据可回溯。
@@ -22,7 +22,7 @@ TomatoLeaf-KG-RAG/
 │   ├── entities.jsonl          # 实体（entity_id, name, type, aliases, source_id）
 │   ├── triples.jsonl           # 三元组（含 evidence_span, source_id, confidence, review_status）
 │   ├── qa_train/val/test/all.jsonl  # 问答集四划分（all = 669 题评测集）
-│   ├── ontology.csv            # 10 类关系的定义域/值域与实际条数
+│   ├── ontology.csv            # 11 类关系的定义域/值域与实际条数
 │   └── dataset_stats.json      # 全量统计（实体类型、关系、来源、置信度、题型）
 ├── scripts/
 │   ├── rag/                    # 检索/生成/评测核心：dataset, kg, embedder, retrieve,
@@ -66,18 +66,21 @@ TomatoLeaf-KG-RAG/
 
 ### 3.2 关系类型
 
-| 关系 | 条数 |
-| --- | --- |
-| 表现为 | 460 |
-| 防治 | 432 |
-| 发生于 | 350 |
-| 施用 | 177 |
-| 寄主为 | 153 |
-| 适宜于 | 129 |
-| 描述 | 67 |
-| 引发 | 62 |
-| 别名为 | 42 |
-| 传播 | 2 |
+| 关系 | 原始谓词 | 条数 |
+| --- | --- | --- |
+| 表现为 | HAS_SYMPTOM | 460 |
+| 防治 | CONTROLLED_BY | 432 |
+| 为害部位 | AFFECTS_PART | 350 |
+| 化学防治 | HAS_CHEMICAL_CONTROL | 177 |
+| 寄主为 | HOSTED_ON | 153 |
+| 发生条件 | OCCURS_UNDER | 100 |
+| 描述 | DESCRIBED_BY | 67 |
+| 引发 | CAUSED_BY | 62 |
+| 别名为 | HAS_ALIAS | 42 |
+| 致病因素 | HAS_CAUSAL_FACTOR | 29 |
+| 传播 | TRANSMITTED_BY | 2 |
+
+注：合计 1874 条。原始数据中“适宜于”标签同时承载 `OCCURS_UNDER` 与 `HAS_CAUSAL_FACTOR`，上表按 `raw_relation` 拆分统计。
 
 ### 3.3 问答任务类型
 
